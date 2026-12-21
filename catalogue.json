@@ -1,0 +1,2221 @@
+{
+ "company": {
+  "name": "Ibexplast Pipes & Fittings",
+  "site": "https://ibexplast.com",
+  "addr": "Plot No. 197/7, Street L-10, Gadoon Amazai Industrial Estate, Swabi, Khyber Pakhtunkhwa 23454, Pakistan",
+  "phone": "+92 302 8574738",
+  "wa": "+92 340 1536059",
+  "sales": "sales@ibexplast.com",
+  "info": "info@ibexplast.com"
+ },
+ "ranges": {
+  "pp": "PP Compression Fittings",
+  "bf": "HDPE Butt Fusion Fittings (PE100)",
+  "bv": "Ball Valves"
+ },
+ "products": [
+  {
+   "id": "pp-straight-coupler",
+   "name": "Straight Coupler",
+   "range": "PP Compression Fittings",
+   "use": "Joins two PE pipes of the same size.",
+   "also_called": "equal coupler, straight connector, joiner, socket",
+   "sizes": [
+    {
+     "code": "SC20",
+     "size": "20mm"
+    },
+    {
+     "code": "SC25",
+     "size": "25mm"
+    },
+    {
+     "code": "SC32",
+     "size": "32mm"
+    },
+    {
+     "code": "SC40",
+     "size": "40mm"
+    },
+    {
+     "code": "SC50",
+     "size": "50mm"
+    },
+    {
+     "code": "SC63",
+     "size": "63mm"
+    },
+    {
+     "code": "SC75",
+     "size": "75mm"
+    },
+    {
+     "code": "SC90",
+     "size": "90mm"
+    },
+    {
+     "code": "SC110",
+     "size": "110mm"
+    }
+   ]
+  },
+  {
+   "id": "pp-equal-bend",
+   "name": "Equal Bend",
+   "range": "PP Compression Fittings",
+   "use": "Turns the pipe line 90 degrees. Same size on both ends.",
+   "also_called": "elbow 90, bend, compression elbow",
+   "sizes": [
+    {
+     "code": "EB20",
+     "size": "20mm"
+    },
+    {
+     "code": "EB25",
+     "size": "25mm"
+    },
+    {
+     "code": "EB32",
+     "size": "32mm"
+    },
+    {
+     "code": "EB40",
+     "size": "40mm"
+    },
+    {
+     "code": "EB50",
+     "size": "50mm"
+    },
+    {
+     "code": "EB63",
+     "size": "63mm"
+    },
+    {
+     "code": "EB75",
+     "size": "75mm"
+    },
+    {
+     "code": "EB90",
+     "size": "90mm"
+    },
+    {
+     "code": "EB110",
+     "size": "110mm"
+    }
+   ]
+  },
+  {
+   "id": "pp-equal-tee",
+   "name": "Equal Tee",
+   "range": "PP Compression Fittings",
+   "use": "Adds a branch of the same size.",
+   "also_called": "tee, T joint, compression tee",
+   "sizes": [
+    {
+     "code": "ET20",
+     "size": "20mm"
+    },
+    {
+     "code": "ET25",
+     "size": "25mm"
+    },
+    {
+     "code": "ET32",
+     "size": "32mm"
+    },
+    {
+     "code": "ET40",
+     "size": "40mm"
+    },
+    {
+     "code": "ET50",
+     "size": "50mm"
+    },
+    {
+     "code": "ET63",
+     "size": "63mm"
+    },
+    {
+     "code": "ET75",
+     "size": "75mm"
+    },
+    {
+     "code": "ET90",
+     "size": "90mm"
+    },
+    {
+     "code": "ET110",
+     "size": "110mm"
+    }
+   ]
+  },
+  {
+   "id": "pp-end-cap",
+   "name": "End Cap",
+   "range": "PP Compression Fittings",
+   "use": "Closes the end of a pipe.",
+   "also_called": "stop end, plug, cap",
+   "sizes": [
+    {
+     "code": "EC20",
+     "size": "20mm"
+    },
+    {
+     "code": "EC25",
+     "size": "25mm"
+    },
+    {
+     "code": "EC32",
+     "size": "32mm"
+    },
+    {
+     "code": "EC40",
+     "size": "40mm"
+    },
+    {
+     "code": "EC50",
+     "size": "50mm"
+    },
+    {
+     "code": "EC63",
+     "size": "63mm"
+    },
+    {
+     "code": "EC75",
+     "size": "75mm"
+    },
+    {
+     "code": "EC90",
+     "size": "90mm"
+    },
+    {
+     "code": "EC110",
+     "size": "110mm"
+    }
+   ]
+  },
+  {
+   "id": "pp-reducing-coupler",
+   "name": "Reducing Coupler",
+   "range": "PP Compression Fittings",
+   "use": "Joins a bigger pipe to a smaller pipe.",
+   "also_called": "reducer, reducing joiner, reducing socket",
+   "sizes": [
+    {
+     "code": "RC25X20",
+     "size": "25x20mm"
+    },
+    {
+     "code": "RC32X20",
+     "size": "32x20mm"
+    },
+    {
+     "code": "RC32X25",
+     "size": "32x25mm"
+    },
+    {
+     "code": "RC40X25",
+     "size": "40x25mm"
+    },
+    {
+     "code": "RC40X32",
+     "size": "40x32mm"
+    },
+    {
+     "code": "RC50X25",
+     "size": "50x25mm"
+    },
+    {
+     "code": "RC50X32",
+     "size": "50x32mm"
+    },
+    {
+     "code": "RC50X40",
+     "size": "50x40mm"
+    },
+    {
+     "code": "RC63X32",
+     "size": "63x32mm"
+    },
+    {
+     "code": "RC63X40",
+     "size": "63x40mm"
+    },
+    {
+     "code": "RC63X50",
+     "size": "63x50mm"
+    },
+    {
+     "code": "RC75X50",
+     "size": "75x50mm"
+    },
+    {
+     "code": "RC75X63",
+     "size": "75x63mm"
+    },
+    {
+     "code": "RC90X63",
+     "size": "90x63mm"
+    },
+    {
+     "code": "RC90X75",
+     "size": "90x75mm"
+    }
+   ]
+  },
+  {
+   "id": "pp-reducing-tee",
+   "name": "Reducing Tee",
+   "range": "PP Compression Fittings",
+   "use": "Adds a smaller branch to the line.",
+   "also_called": "reduced tee, branch tee",
+   "sizes": [
+    {
+     "code": "RT25X20",
+     "size": "25x20mm"
+    },
+    {
+     "code": "RT32X20",
+     "size": "32x20mm"
+    },
+    {
+     "code": "RT32X25",
+     "size": "32x25mm"
+    },
+    {
+     "code": "RT40X25",
+     "size": "40x25mm"
+    },
+    {
+     "code": "RT40X32",
+     "size": "40x32mm"
+    },
+    {
+     "code": "RT50X25",
+     "size": "50x25mm"
+    },
+    {
+     "code": "RT50X32",
+     "size": "50x32mm"
+    },
+    {
+     "code": "RT50X40",
+     "size": "50x40mm"
+    },
+    {
+     "code": "RT63X32",
+     "size": "63x32mm"
+    },
+    {
+     "code": "RT63X40",
+     "size": "63x40mm"
+    },
+    {
+     "code": "RT63X50",
+     "size": "63x50mm"
+    },
+    {
+     "code": "RT75X50",
+     "size": "75x50mm"
+    },
+    {
+     "code": "RT75X63",
+     "size": "75x63mm"
+    },
+    {
+     "code": "RT90X63",
+     "size": "90x63mm"
+    },
+    {
+     "code": "RT90X75",
+     "size": "90x75mm"
+    }
+   ]
+  },
+  {
+   "id": "pp-male-threaded-adapter",
+   "name": "Male Threaded Adapter",
+   "range": "PP Compression Fittings",
+   "use": "Goes from PE pipe to a male thread.",
+   "also_called": "MTA, male adaptor, male connector, BSP male",
+   "sizes": [
+    {
+     "code": "MTA201",
+     "size": "20x1/2\""
+    },
+    {
+     "code": "MTA202",
+     "size": "20x3/4\""
+    },
+    {
+     "code": "MTA203",
+     "size": "20x1\""
+    },
+    {
+     "code": "MTA251",
+     "size": "25x3/4\""
+    },
+    {
+     "code": "MTA252",
+     "size": "25x1\""
+    },
+    {
+     "code": "MTA253",
+     "size": "25x1-1/4\""
+    },
+    {
+     "code": "MTA254",
+     "size": "25x1-1/2\""
+    },
+    {
+     "code": "MTA321",
+     "size": "32x1\""
+    },
+    {
+     "code": "MTA322",
+     "size": "32x1-1/4\""
+    },
+    {
+     "code": "MTA323",
+     "size": "32x1-1/2\""
+    },
+    {
+     "code": "MTA401",
+     "size": "40x1\""
+    },
+    {
+     "code": "MTA402",
+     "size": "40x1-1/4\""
+    },
+    {
+     "code": "MTA403",
+     "size": "40x1-1/2\""
+    },
+    {
+     "code": "MTA501",
+     "size": "50x1-1/4\""
+    },
+    {
+     "code": "MTA502",
+     "size": "50x1-1/2\""
+    },
+    {
+     "code": "MTA503",
+     "size": "50x2\""
+    },
+    {
+     "code": "MTA632",
+     "size": "63x2-1/2\""
+    },
+    {
+     "code": "MTA631",
+     "size": "63x2\""
+    },
+    {
+     "code": "MTA751",
+     "size": "75x2-1/2\""
+    },
+    {
+     "code": "MTA752",
+     "size": "75x3\""
+    },
+    {
+     "code": "MTA901",
+     "size": "90x3\""
+    }
+   ]
+  },
+  {
+   "id": "pp-female-threaded-adapter",
+   "name": "Female Threaded Adapter",
+   "range": "PP Compression Fittings",
+   "use": "Goes from PE pipe to a female thread.",
+   "also_called": "FTA, female adaptor, female connector, BSP female",
+   "sizes": [
+    {
+     "code": "FTA201",
+     "size": "20x1/2\""
+    },
+    {
+     "code": "FTA202",
+     "size": "20x3/4\""
+    },
+    {
+     "code": "FTA251",
+     "size": "25x3/4\""
+    },
+    {
+     "code": "FTA252",
+     "size": "25x1\""
+    },
+    {
+     "code": "FTA321",
+     "size": "32x1\""
+    },
+    {
+     "code": "FTA402",
+     "size": "40x1-1/4\""
+    },
+    {
+     "code": "FTA502",
+     "size": "50x1-1/2\""
+    },
+    {
+     "code": "FTA631",
+     "size": "63x2\""
+    },
+    {
+     "code": "FTA751",
+     "size": "75x2-1/2\""
+    },
+    {
+     "code": "FTA901",
+     "size": "90x3\""
+    }
+   ]
+  },
+  {
+   "id": "pp-male-bend",
+   "name": "Male Bend",
+   "range": "PP Compression Fittings",
+   "use": "A 90 degree bend with a male thread.",
+   "also_called": "male elbow, threaded elbow",
+   "sizes": [
+    {
+     "code": "MB20",
+     "size": "20x1/2\""
+    },
+    {
+     "code": "MB25",
+     "size": "25x3/4\""
+    },
+    {
+     "code": "MB32",
+     "size": "32x1\""
+    },
+    {
+     "code": "MB40",
+     "size": "40x1-1/4\""
+    },
+    {
+     "code": "MB50",
+     "size": "50x1-1/2\""
+    },
+    {
+     "code": "MB63",
+     "size": "63x2\""
+    },
+    {
+     "code": "MB75",
+     "size": "75x2-1/2\""
+    },
+    {
+     "code": "MB90",
+     "size": "90x3\""
+    }
+   ]
+  },
+  {
+   "id": "pp-female-bend",
+   "name": "Female Bend",
+   "range": "PP Compression Fittings",
+   "use": "A 90 degree bend with a female thread.",
+   "also_called": "female elbow",
+   "sizes": [
+    {
+     "code": "FB201",
+     "size": "20x1/2\""
+    },
+    {
+     "code": "FB202",
+     "size": "20x3/4\""
+    },
+    {
+     "code": "FB251",
+     "size": "25x3/4\""
+    },
+    {
+     "code": "FB321",
+     "size": "32x1\""
+    },
+    {
+     "code": "FB502",
+     "size": "50x1-1/2\""
+    },
+    {
+     "code": "FB631",
+     "size": "63x2\""
+    }
+   ]
+  },
+  {
+   "id": "pp-male-tee",
+   "name": "Male Tee",
+   "range": "PP Compression Fittings",
+   "use": "A tee with a male threaded branch.",
+   "also_called": "threaded tee male",
+   "sizes": [
+    {
+     "code": "MT20",
+     "size": "20x1/2\""
+    },
+    {
+     "code": "MT25",
+     "size": "25x3/4\""
+    },
+    {
+     "code": "MT32",
+     "size": "32x1\""
+    },
+    {
+     "code": "MT40",
+     "size": "40x1-1/4\""
+    },
+    {
+     "code": "MT50",
+     "size": "50x1-1/2\""
+    },
+    {
+     "code": "MT63",
+     "size": "63x2\""
+    }
+   ]
+  },
+  {
+   "id": "pp-female-tee",
+   "name": "Female Tee",
+   "range": "PP Compression Fittings",
+   "use": "A tee with a female threaded branch.",
+   "also_called": "threaded tee female",
+   "sizes": [
+    {
+     "code": "FT201",
+     "size": "20x1/2\""
+    },
+    {
+     "code": "FT202",
+     "size": "20x3/4\""
+    },
+    {
+     "code": "FT251",
+     "size": "25x3/4\""
+    },
+    {
+     "code": "FT252",
+     "size": "25x1\""
+    },
+    {
+     "code": "FT321",
+     "size": "32x1\""
+    }
+   ]
+  },
+  {
+   "id": "pp-clamp-saddle",
+   "name": "Clamp Saddle",
+   "range": "PP Compression Fittings",
+   "use": "Takes a branch from a pipe that is already laid.",
+   "also_called": "tapping saddle, service saddle, saddle clamp",
+   "sizes": [
+    {
+     "code": "CS32",
+     "size": "32x1/2\""
+    },
+    {
+     "code": "CS40",
+     "size": "40x1/2\""
+    },
+    {
+     "code": "CS501",
+     "size": "50x1/2\""
+    },
+    {
+     "code": "CS502",
+     "size": "50x3/4\""
+    },
+    {
+     "code": "CS631",
+     "size": "63x1/2\""
+    },
+    {
+     "code": "CS632",
+     "size": "63x3/4\""
+    },
+    {
+     "code": "CS751",
+     "size": "75x1/2\""
+    },
+    {
+     "code": "CS752",
+     "size": "75x3/4\""
+    },
+    {
+     "code": "CS901",
+     "size": "90x1/2\""
+    },
+    {
+     "code": "CS902",
+     "size": "90x3/4\""
+    },
+    {
+     "code": "CS1101",
+     "size": "110x1/2\""
+    },
+    {
+     "code": "CS1102",
+     "size": "110x3/4\""
+    },
+    {
+     "code": "CS1103",
+     "size": "110x1\""
+    }
+   ]
+  },
+  {
+   "id": "bf-equal-tee",
+   "name": "Equal Tee",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Same-size branch for a fused PE100 line.",
+   "also_called": "tee, T joint, compression tee",
+   "sizes": [
+    {
+     "code": "BFET63",
+     "size": "63mm"
+    },
+    {
+     "code": "BFET75",
+     "size": "75mm"
+    },
+    {
+     "code": "BFET90",
+     "size": "90mm"
+    },
+    {
+     "code": "BFET110",
+     "size": "110mm"
+    },
+    {
+     "code": "BFET125",
+     "size": "125mm"
+    },
+    {
+     "code": "BFET140",
+     "size": "140mm"
+    },
+    {
+     "code": "BFET160",
+     "size": "160mm"
+    },
+    {
+     "code": "BFET180",
+     "size": "180mm"
+    },
+    {
+     "code": "BFET200",
+     "size": "200mm"
+    },
+    {
+     "code": "BFET225",
+     "size": "225mm"
+    },
+    {
+     "code": "BFET250",
+     "size": "250mm"
+    },
+    {
+     "code": "BFET280",
+     "size": "280mm"
+    },
+    {
+     "code": "BFET315",
+     "size": "315mm"
+    },
+    {
+     "code": "BFET355",
+     "size": "355mm"
+    },
+    {
+     "code": "BFET400",
+     "size": "400mm"
+    },
+    {
+     "code": "BFET450",
+     "size": "450mm"
+    },
+    {
+     "code": "BFET500",
+     "size": "500mm"
+    },
+    {
+     "code": "BFET560",
+     "size": "560mm"
+    },
+    {
+     "code": "BFET630",
+     "size": "630mm"
+    },
+    {
+     "code": "BFET710",
+     "size": "710mm"
+    },
+    {
+     "code": "BFET800",
+     "size": "800mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-equal-elbow-90",
+   "name": "Equal Elbow 90°",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Turns a fused line 90 degrees.",
+   "also_called": "90 degree elbow, bend",
+   "sizes": [
+    {
+     "code": "BFE90-63",
+     "size": "63mm"
+    },
+    {
+     "code": "BFE90-75",
+     "size": "75mm"
+    },
+    {
+     "code": "BFE90-90",
+     "size": "90mm"
+    },
+    {
+     "code": "BFE90-110",
+     "size": "110mm"
+    },
+    {
+     "code": "BFE90-125",
+     "size": "125mm"
+    },
+    {
+     "code": "BFE90-140",
+     "size": "140mm"
+    },
+    {
+     "code": "BFE90-160",
+     "size": "160mm"
+    },
+    {
+     "code": "BFE90-180",
+     "size": "180mm"
+    },
+    {
+     "code": "BFE90-200",
+     "size": "200mm"
+    },
+    {
+     "code": "BFE90-225",
+     "size": "225mm"
+    },
+    {
+     "code": "BFE90-250",
+     "size": "250mm"
+    },
+    {
+     "code": "BFE90-280",
+     "size": "280mm"
+    },
+    {
+     "code": "BFE90-315",
+     "size": "315mm"
+    },
+    {
+     "code": "BFE90-355",
+     "size": "355mm"
+    },
+    {
+     "code": "BFE90-400",
+     "size": "400mm"
+    },
+    {
+     "code": "BFE90-450",
+     "size": "450mm"
+    },
+    {
+     "code": "BFE90-500",
+     "size": "500mm"
+    },
+    {
+     "code": "BFE90-560",
+     "size": "560mm"
+    },
+    {
+     "code": "BFE90-630",
+     "size": "630mm"
+    },
+    {
+     "code": "BFE90-710",
+     "size": "710mm"
+    },
+    {
+     "code": "BFE90-800",
+     "size": "800mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-equal-elbow-45",
+   "name": "Equal Elbow 45°",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Turns a fused line 45 degrees.",
+   "also_called": "45 degree elbow, bend",
+   "sizes": [
+    {
+     "code": "BFE45-63",
+     "size": "63mm"
+    },
+    {
+     "code": "BFE45-75",
+     "size": "75mm"
+    },
+    {
+     "code": "BFE45-90",
+     "size": "90mm"
+    },
+    {
+     "code": "BFE45-110",
+     "size": "110mm"
+    },
+    {
+     "code": "BFE45-125",
+     "size": "125mm"
+    },
+    {
+     "code": "BFE45-140",
+     "size": "140mm"
+    },
+    {
+     "code": "BFE45-160",
+     "size": "160mm"
+    },
+    {
+     "code": "BFE45-180",
+     "size": "180mm"
+    },
+    {
+     "code": "BFE45-200",
+     "size": "200mm"
+    },
+    {
+     "code": "BFE45-225",
+     "size": "225mm"
+    },
+    {
+     "code": "BFE45-250",
+     "size": "250mm"
+    },
+    {
+     "code": "BFE45-280",
+     "size": "280mm"
+    },
+    {
+     "code": "BFE45-315",
+     "size": "315mm"
+    },
+    {
+     "code": "BFE45-355",
+     "size": "355mm"
+    },
+    {
+     "code": "BFE45-400",
+     "size": "400mm"
+    },
+    {
+     "code": "BFE45-450",
+     "size": "450mm"
+    },
+    {
+     "code": "BFE45-500",
+     "size": "500mm"
+    },
+    {
+     "code": "BFE45-560",
+     "size": "560mm"
+    },
+    {
+     "code": "BFE45-630",
+     "size": "630mm"
+    },
+    {
+     "code": "BFE45-710",
+     "size": "710mm"
+    },
+    {
+     "code": "BFE45-800",
+     "size": "800mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-equal-cross",
+   "name": "Equal Cross",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Four-way joint of one size.",
+   "also_called": "cross, four way",
+   "sizes": [
+    {
+     "code": "BFEX63",
+     "size": "63mm"
+    },
+    {
+     "code": "BFEX75",
+     "size": "75mm"
+    },
+    {
+     "code": "BFEX90",
+     "size": "90mm"
+    },
+    {
+     "code": "BFEX110",
+     "size": "110mm"
+    },
+    {
+     "code": "BFEX125",
+     "size": "125mm"
+    },
+    {
+     "code": "BFEX160",
+     "size": "160mm"
+    },
+    {
+     "code": "BFEX180",
+     "size": "180mm"
+    },
+    {
+     "code": "BFEX200",
+     "size": "200mm"
+    },
+    {
+     "code": "BFEX225",
+     "size": "225mm"
+    },
+    {
+     "code": "BFEX250",
+     "size": "250mm"
+    },
+    {
+     "code": "BFEX315",
+     "size": "315mm"
+    },
+    {
+     "code": "BFEX355",
+     "size": "355mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-stub-end",
+   "name": "Stub End",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Makes a flanged joint with a backing ring.",
+   "also_called": "flange adaptor, stub flange",
+   "sizes": [
+    {
+     "code": "BFSE63",
+     "size": "63mm"
+    },
+    {
+     "code": "BFSE75",
+     "size": "75mm"
+    },
+    {
+     "code": "BFSE90",
+     "size": "90mm"
+    },
+    {
+     "code": "BFSE110",
+     "size": "110mm"
+    },
+    {
+     "code": "BFSE125",
+     "size": "125mm"
+    },
+    {
+     "code": "BFSE140",
+     "size": "140mm"
+    },
+    {
+     "code": "BFSE160",
+     "size": "160mm"
+    },
+    {
+     "code": "BFSE180",
+     "size": "180mm"
+    },
+    {
+     "code": "BFSE200",
+     "size": "200mm"
+    },
+    {
+     "code": "BFSE225",
+     "size": "225mm"
+    },
+    {
+     "code": "BFSE250",
+     "size": "250mm"
+    },
+    {
+     "code": "BFSE280",
+     "size": "280mm"
+    },
+    {
+     "code": "BFSE315",
+     "size": "315mm"
+    },
+    {
+     "code": "BFSE355",
+     "size": "355mm"
+    },
+    {
+     "code": "BFSE400",
+     "size": "400mm"
+    },
+    {
+     "code": "BFSE450",
+     "size": "450mm"
+    },
+    {
+     "code": "BFSE500",
+     "size": "500mm"
+    },
+    {
+     "code": "BFSE560",
+     "size": "560mm"
+    },
+    {
+     "code": "BFSE630",
+     "size": "630mm"
+    },
+    {
+     "code": "BFSE710",
+     "size": "710mm"
+    },
+    {
+     "code": "BFSE800",
+     "size": "800mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-end-cap",
+   "name": "End Cap",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Closes a fused pipe run.",
+   "also_called": "stop end, plug, cap",
+   "sizes": [
+    {
+     "code": "BFEC63",
+     "size": "63mm"
+    },
+    {
+     "code": "BFEC75",
+     "size": "75mm"
+    },
+    {
+     "code": "BFEC90",
+     "size": "90mm"
+    },
+    {
+     "code": "BFEC110",
+     "size": "110mm"
+    },
+    {
+     "code": "BFEC125",
+     "size": "125mm"
+    },
+    {
+     "code": "BFEC140",
+     "size": "140mm"
+    },
+    {
+     "code": "BFEC160",
+     "size": "160mm"
+    },
+    {
+     "code": "BFEC180",
+     "size": "180mm"
+    },
+    {
+     "code": "BFEC200",
+     "size": "200mm"
+    },
+    {
+     "code": "BFEC225",
+     "size": "225mm"
+    },
+    {
+     "code": "BFEC250",
+     "size": "250mm"
+    },
+    {
+     "code": "BFEC280",
+     "size": "280mm"
+    },
+    {
+     "code": "BFEC315",
+     "size": "315mm"
+    },
+    {
+     "code": "BFEC355",
+     "size": "355mm"
+    },
+    {
+     "code": "BFEC400",
+     "size": "400mm"
+    },
+    {
+     "code": "BFEC450",
+     "size": "450mm"
+    },
+    {
+     "code": "BFEC500",
+     "size": "500mm"
+    },
+    {
+     "code": "BFEC560",
+     "size": "560mm"
+    },
+    {
+     "code": "BFEC630",
+     "size": "630mm"
+    },
+    {
+     "code": "BFEC710",
+     "size": "710mm"
+    },
+    {
+     "code": "BFEC800",
+     "size": "800mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-reducer",
+   "name": "Reducer",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Joins two pipe sizes in one fused line.",
+   "also_called": "concentric reducer",
+   "sizes": [
+    {
+     "code": "BFR63X50",
+     "size": "63x50mm"
+    },
+    {
+     "code": "BFR75X50",
+     "size": "75x50mm"
+    },
+    {
+     "code": "BFR75X63",
+     "size": "75x63mm"
+    },
+    {
+     "code": "BFR90X50",
+     "size": "90x50mm"
+    },
+    {
+     "code": "BFR90X63",
+     "size": "90x63mm"
+    },
+    {
+     "code": "BFR90X75",
+     "size": "90x75mm"
+    },
+    {
+     "code": "BFR110X50",
+     "size": "110x50mm"
+    },
+    {
+     "code": "BFR110X63",
+     "size": "110x63mm"
+    },
+    {
+     "code": "BFR110X75",
+     "size": "110x75mm"
+    },
+    {
+     "code": "BFR110X90",
+     "size": "110x90mm"
+    },
+    {
+     "code": "BFR125X63",
+     "size": "125x63mm"
+    },
+    {
+     "code": "BFR125X75",
+     "size": "125x75mm"
+    },
+    {
+     "code": "BFR125X90",
+     "size": "125x90mm"
+    },
+    {
+     "code": "BFR125X110",
+     "size": "125x110mm"
+    },
+    {
+     "code": "BFR160X63",
+     "size": "160x63mm"
+    },
+    {
+     "code": "BFR160X75",
+     "size": "160x75mm"
+    },
+    {
+     "code": "BFR160X90",
+     "size": "160x90mm"
+    },
+    {
+     "code": "BFR160X110",
+     "size": "160x110mm"
+    },
+    {
+     "code": "BFR160X125",
+     "size": "160x125mm"
+    },
+    {
+     "code": "BFR180X75",
+     "size": "180x75mm"
+    },
+    {
+     "code": "BFR180X90",
+     "size": "180x90mm"
+    },
+    {
+     "code": "BFR180X110",
+     "size": "180x110mm"
+    },
+    {
+     "code": "BFR180X125",
+     "size": "180x125mm"
+    },
+    {
+     "code": "BFR180X160",
+     "size": "180x160mm"
+    },
+    {
+     "code": "BFR200X63",
+     "size": "200x63mm"
+    },
+    {
+     "code": "BFR200X90",
+     "size": "200x90mm"
+    },
+    {
+     "code": "BFR200X110",
+     "size": "200x110mm"
+    },
+    {
+     "code": "BFR200X160",
+     "size": "200x160mm"
+    },
+    {
+     "code": "BFR200X180",
+     "size": "200x180mm"
+    },
+    {
+     "code": "BFR225X90",
+     "size": "225x90mm"
+    },
+    {
+     "code": "BFR225X110",
+     "size": "225x110mm"
+    },
+    {
+     "code": "BFR225X125",
+     "size": "225x125mm"
+    },
+    {
+     "code": "BFR225X160",
+     "size": "225x160mm"
+    },
+    {
+     "code": "BFR225X180",
+     "size": "225x180mm"
+    },
+    {
+     "code": "BFR225X200",
+     "size": "225x200mm"
+    },
+    {
+     "code": "BFR250X90",
+     "size": "250x90mm"
+    },
+    {
+     "code": "BFR250X110",
+     "size": "250x110mm"
+    },
+    {
+     "code": "BFR250X125",
+     "size": "250x125mm"
+    },
+    {
+     "code": "BFR250X160",
+     "size": "250x160mm"
+    },
+    {
+     "code": "BFR250X180",
+     "size": "250x180mm"
+    },
+    {
+     "code": "BFR250X200",
+     "size": "250x200mm"
+    },
+    {
+     "code": "BFR250X225",
+     "size": "250x225mm"
+    },
+    {
+     "code": "BFR280X90",
+     "size": "280x90mm"
+    },
+    {
+     "code": "BFR280X110",
+     "size": "280x110mm"
+    },
+    {
+     "code": "BFR280X125",
+     "size": "280x125mm"
+    },
+    {
+     "code": "BFR280X160",
+     "size": "280x160mm"
+    },
+    {
+     "code": "BFR280X180",
+     "size": "280x180mm"
+    },
+    {
+     "code": "BFR280X200",
+     "size": "280x200mm"
+    },
+    {
+     "code": "BFR280X225",
+     "size": "280x225mm"
+    },
+    {
+     "code": "BFR280X250",
+     "size": "280x250mm"
+    },
+    {
+     "code": "BFR315X90",
+     "size": "315x90mm"
+    },
+    {
+     "code": "BFR315X110",
+     "size": "315x110mm"
+    },
+    {
+     "code": "BFR315X125",
+     "size": "315x125mm"
+    },
+    {
+     "code": "BFR315X160",
+     "size": "315x160mm"
+    },
+    {
+     "code": "BFR315X180",
+     "size": "315x180mm"
+    },
+    {
+     "code": "BFR315X200",
+     "size": "315x200mm"
+    },
+    {
+     "code": "BFR315X225",
+     "size": "315x225mm"
+    },
+    {
+     "code": "BFR315X250",
+     "size": "315x250mm"
+    },
+    {
+     "code": "BFR315X280",
+     "size": "315x280mm"
+    },
+    {
+     "code": "BFR355X90",
+     "size": "355x90mm"
+    },
+    {
+     "code": "BFR355X110",
+     "size": "355x110mm"
+    },
+    {
+     "code": "BFR355X125",
+     "size": "355x125mm"
+    },
+    {
+     "code": "BFR355X160",
+     "size": "355x160mm"
+    },
+    {
+     "code": "BFR355X180",
+     "size": "355x180mm"
+    },
+    {
+     "code": "BFR355X200",
+     "size": "355x200mm"
+    },
+    {
+     "code": "BFR355X225",
+     "size": "355x225mm"
+    },
+    {
+     "code": "BFR355X250",
+     "size": "355x250mm"
+    },
+    {
+     "code": "BFR355X315",
+     "size": "355x315mm"
+    },
+    {
+     "code": "BFR400X160",
+     "size": "400x160mm"
+    },
+    {
+     "code": "BFR400X180",
+     "size": "400x180mm"
+    },
+    {
+     "code": "BFR400X200",
+     "size": "400x200mm"
+    },
+    {
+     "code": "BFR400X250",
+     "size": "400x250mm"
+    },
+    {
+     "code": "BFR400X315",
+     "size": "400x315mm"
+    },
+    {
+     "code": "BFR400X355",
+     "size": "400x355mm"
+    },
+    {
+     "code": "BFR450X160",
+     "size": "450x160mm"
+    },
+    {
+     "code": "BFR450X200",
+     "size": "450x200mm"
+    },
+    {
+     "code": "BFR450X250",
+     "size": "450x250mm"
+    },
+    {
+     "code": "BFR450X315",
+     "size": "450x315mm"
+    },
+    {
+     "code": "BFR450X355",
+     "size": "450x355mm"
+    },
+    {
+     "code": "BFR450X400",
+     "size": "450x400mm"
+    },
+    {
+     "code": "BFR500X160",
+     "size": "500x160mm"
+    },
+    {
+     "code": "BFR500X180",
+     "size": "500x180mm"
+    },
+    {
+     "code": "BFR500X200",
+     "size": "500x200mm"
+    },
+    {
+     "code": "BFR500X250",
+     "size": "500x250mm"
+    },
+    {
+     "code": "BFR500X315",
+     "size": "500x315mm"
+    },
+    {
+     "code": "BFR500X355",
+     "size": "500x355mm"
+    },
+    {
+     "code": "BFR500X400",
+     "size": "500x400mm"
+    },
+    {
+     "code": "BFR500X450",
+     "size": "500x450mm"
+    },
+    {
+     "code": "BFR560X160",
+     "size": "560x160mm"
+    },
+    {
+     "code": "BFR560X200",
+     "size": "560x200mm"
+    },
+    {
+     "code": "BFR560X250",
+     "size": "560x250mm"
+    },
+    {
+     "code": "BFR560X315",
+     "size": "560x315mm"
+    },
+    {
+     "code": "BFR560X355",
+     "size": "560x355mm"
+    },
+    {
+     "code": "BFR560X400",
+     "size": "560x400mm"
+    },
+    {
+     "code": "BFR560X450",
+     "size": "560x450mm"
+    },
+    {
+     "code": "BFR560X500",
+     "size": "560x500mm"
+    },
+    {
+     "code": "BFR630X200",
+     "size": "630x200mm"
+    },
+    {
+     "code": "BFR630X250",
+     "size": "630x250mm"
+    },
+    {
+     "code": "BFR630X315",
+     "size": "630x315mm"
+    },
+    {
+     "code": "BFR630X355",
+     "size": "630x355mm"
+    },
+    {
+     "code": "BFR630X400",
+     "size": "630x400mm"
+    },
+    {
+     "code": "BFR630X450",
+     "size": "630x450mm"
+    },
+    {
+     "code": "BFR630X500",
+     "size": "630x500mm"
+    },
+    {
+     "code": "BFR630X560",
+     "size": "630x560mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-reducing-tee",
+   "name": "Reducing Tee",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Smaller branch from a fused main line.",
+   "also_called": "reduced tee, branch tee",
+   "sizes": [
+    {
+     "code": "BFRT75X63",
+     "size": "75x63mm"
+    },
+    {
+     "code": "BFRT90X50",
+     "size": "90x50mm"
+    },
+    {
+     "code": "BFRT90X63",
+     "size": "90x63mm"
+    },
+    {
+     "code": "BFRT90X75",
+     "size": "90x75mm"
+    },
+    {
+     "code": "BFRT110X50",
+     "size": "110x50mm"
+    },
+    {
+     "code": "BFRT110X63",
+     "size": "110x63mm"
+    },
+    {
+     "code": "BFRT110X75",
+     "size": "110x75mm"
+    },
+    {
+     "code": "BFRT110X90",
+     "size": "110x90mm"
+    },
+    {
+     "code": "BFRT125X75",
+     "size": "125x75mm"
+    },
+    {
+     "code": "BFRT125X90",
+     "size": "125x90mm"
+    },
+    {
+     "code": "BFRT125X110",
+     "size": "125x110mm"
+    },
+    {
+     "code": "BFRT160X63",
+     "size": "160x63mm"
+    },
+    {
+     "code": "BFRT160X75",
+     "size": "160x75mm"
+    },
+    {
+     "code": "BFRT160X90",
+     "size": "160x90mm"
+    },
+    {
+     "code": "BFRT160X110",
+     "size": "160x110mm"
+    },
+    {
+     "code": "BFRT160X125",
+     "size": "160x125mm"
+    },
+    {
+     "code": "BFRT180X90",
+     "size": "180x90mm"
+    },
+    {
+     "code": "BFRT180X110",
+     "size": "180x110mm"
+    },
+    {
+     "code": "BFRT180X125",
+     "size": "180x125mm"
+    },
+    {
+     "code": "BFRT180X160",
+     "size": "180x160mm"
+    },
+    {
+     "code": "BFRT200X75",
+     "size": "200x75mm"
+    },
+    {
+     "code": "BFRT200X90",
+     "size": "200x90mm"
+    },
+    {
+     "code": "BFRT200X110",
+     "size": "200x110mm"
+    },
+    {
+     "code": "BFRT200X160",
+     "size": "200x160mm"
+    },
+    {
+     "code": "BFRT200X180",
+     "size": "200x180mm"
+    },
+    {
+     "code": "BFRT225X90",
+     "size": "225x90mm"
+    },
+    {
+     "code": "BFRT225X110",
+     "size": "225x110mm"
+    },
+    {
+     "code": "BFRT225X125",
+     "size": "225x125mm"
+    },
+    {
+     "code": "BFRT225X160",
+     "size": "225x160mm"
+    },
+    {
+     "code": "BFRT225X180",
+     "size": "225x180mm"
+    },
+    {
+     "code": "BFRT225X200",
+     "size": "225x200mm"
+    },
+    {
+     "code": "BFRT250X90",
+     "size": "250x90mm"
+    },
+    {
+     "code": "BFRT250X110",
+     "size": "250x110mm"
+    },
+    {
+     "code": "BFRT250X125",
+     "size": "250x125mm"
+    },
+    {
+     "code": "BFRT250X160",
+     "size": "250x160mm"
+    },
+    {
+     "code": "BFRT250X180",
+     "size": "250x180mm"
+    },
+    {
+     "code": "BFRT250X200",
+     "size": "250x200mm"
+    },
+    {
+     "code": "BFRT250X225",
+     "size": "250x225mm"
+    },
+    {
+     "code": "BFRT280X90",
+     "size": "280x90mm"
+    },
+    {
+     "code": "BFRT280X110",
+     "size": "280x110mm"
+    },
+    {
+     "code": "BFRT280X125",
+     "size": "280x125mm"
+    },
+    {
+     "code": "BFRT280X160",
+     "size": "280x160mm"
+    },
+    {
+     "code": "BFRT280X180",
+     "size": "280x180mm"
+    },
+    {
+     "code": "BFRT280X200",
+     "size": "280x200mm"
+    },
+    {
+     "code": "BFRT280X225",
+     "size": "280x225mm"
+    },
+    {
+     "code": "BFRT280X250",
+     "size": "280x250mm"
+    },
+    {
+     "code": "BFRT315X90",
+     "size": "315x90mm"
+    },
+    {
+     "code": "BFRT315X110",
+     "size": "315x110mm"
+    },
+    {
+     "code": "BFRT315X125",
+     "size": "315x125mm"
+    },
+    {
+     "code": "BFRT315X160",
+     "size": "315x160mm"
+    },
+    {
+     "code": "BFRT315X200",
+     "size": "315x200mm"
+    },
+    {
+     "code": "BFRT315X225",
+     "size": "315x225mm"
+    },
+    {
+     "code": "BFRT315X250",
+     "size": "315x250mm"
+    },
+    {
+     "code": "BFRT315X280",
+     "size": "315x280mm"
+    },
+    {
+     "code": "BFRT355X90",
+     "size": "355x90mm"
+    },
+    {
+     "code": "BFRT355X110",
+     "size": "355x110mm"
+    },
+    {
+     "code": "BFRT355X125",
+     "size": "355x125mm"
+    },
+    {
+     "code": "BFRT355X160",
+     "size": "355x160mm"
+    },
+    {
+     "code": "BFRT355X180",
+     "size": "355x180mm"
+    },
+    {
+     "code": "BFRT355X200",
+     "size": "355x200mm"
+    },
+    {
+     "code": "BFRT355X225",
+     "size": "355x225mm"
+    },
+    {
+     "code": "BFRT355X250",
+     "size": "355x250mm"
+    },
+    {
+     "code": "BFRT355X315",
+     "size": "355x315mm"
+    },
+    {
+     "code": "BFRT400X160",
+     "size": "400x160mm"
+    },
+    {
+     "code": "BFRT400X180",
+     "size": "400x180mm"
+    },
+    {
+     "code": "BFRT400X200",
+     "size": "400x200mm"
+    },
+    {
+     "code": "BFRT400X250",
+     "size": "400x250mm"
+    },
+    {
+     "code": "BFRT400X315",
+     "size": "400x315mm"
+    },
+    {
+     "code": "BFRT400X355",
+     "size": "400x355mm"
+    },
+    {
+     "code": "BFRT450X110",
+     "size": "450x110mm"
+    },
+    {
+     "code": "BFRT450X160",
+     "size": "450x160mm"
+    },
+    {
+     "code": "BFRT450X200",
+     "size": "450x200mm"
+    },
+    {
+     "code": "BFRT450X250",
+     "size": "450x250mm"
+    },
+    {
+     "code": "BFRT450X315",
+     "size": "450x315mm"
+    },
+    {
+     "code": "BFRT450X355",
+     "size": "450x355mm"
+    },
+    {
+     "code": "BFRT450X400",
+     "size": "450x400mm"
+    },
+    {
+     "code": "BFRT500X110",
+     "size": "500x110mm"
+    },
+    {
+     "code": "BFRT500X160",
+     "size": "500x160mm"
+    },
+    {
+     "code": "BFRT500X180",
+     "size": "500x180mm"
+    },
+    {
+     "code": "BFRT500X200",
+     "size": "500x200mm"
+    },
+    {
+     "code": "BFRT500X250",
+     "size": "500x250mm"
+    },
+    {
+     "code": "BFRT500X315",
+     "size": "500x315mm"
+    },
+    {
+     "code": "BFRT500X355",
+     "size": "500x355mm"
+    },
+    {
+     "code": "BFRT500X400",
+     "size": "500x400mm"
+    },
+    {
+     "code": "BFRT500X450",
+     "size": "500x450mm"
+    },
+    {
+     "code": "BFRT560X110",
+     "size": "560x110mm"
+    },
+    {
+     "code": "BFRT560X160",
+     "size": "560x160mm"
+    },
+    {
+     "code": "BFRT560X200",
+     "size": "560x200mm"
+    },
+    {
+     "code": "BFRT560X250",
+     "size": "560x250mm"
+    },
+    {
+     "code": "BFRT560X315",
+     "size": "560x315mm"
+    },
+    {
+     "code": "BFRT560X355",
+     "size": "560x355mm"
+    },
+    {
+     "code": "BFRT560X400",
+     "size": "560x400mm"
+    },
+    {
+     "code": "BFRT560X450",
+     "size": "560x450mm"
+    },
+    {
+     "code": "BFRT560X500",
+     "size": "560x500mm"
+    },
+    {
+     "code": "BFRT630X110",
+     "size": "630x110mm"
+    },
+    {
+     "code": "BFRT630X160",
+     "size": "630x160mm"
+    },
+    {
+     "code": "BFRT630X200",
+     "size": "630x200mm"
+    },
+    {
+     "code": "BFRT630X250",
+     "size": "630x250mm"
+    },
+    {
+     "code": "BFRT630X315",
+     "size": "630x315mm"
+    },
+    {
+     "code": "BFRT630X355",
+     "size": "630x355mm"
+    },
+    {
+     "code": "BFRT630X400",
+     "size": "630x400mm"
+    },
+    {
+     "code": "BFRT630X450",
+     "size": "630x450mm"
+    },
+    {
+     "code": "BFRT630X500",
+     "size": "630x500mm"
+    }
+   ]
+  },
+  {
+   "id": "bf-repair-clamp",
+   "name": "Repair Clamp",
+   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "use": "Seals a damaged pipe without cutting it.",
+   "also_called": "pipe repair clamp, leak clamp",
+   "sizes": [
+    {
+     "code": "BFRCL63",
+     "size": "63mm"
+    },
+    {
+     "code": "BFRCL75",
+     "size": "75mm"
+    },
+    {
+     "code": "BFRCL90",
+     "size": "90mm"
+    },
+    {
+     "code": "BFRCL110",
+     "size": "110mm"
+    },
+    {
+     "code": "BFRCL125",
+     "size": "125mm"
+    },
+    {
+     "code": "BFRCL160",
+     "size": "160mm"
+    },
+    {
+     "code": "BFRCL200",
+     "size": "200mm"
+    },
+    {
+     "code": "BFRCL225",
+     "size": "225mm"
+    },
+    {
+     "code": "BFRCL250",
+     "size": "250mm"
+    },
+    {
+     "code": "BFRCL315",
+     "size": "315mm"
+    }
+   ]
+  },
+  {
+   "id": "bv-hdpe-straight-valve",
+   "name": "HDPE Straight Valve",
+   "range": "Ball Valves",
+   "use": "Ball valve with compression ends for PE pipe.",
+   "also_called": "compression ball valve, PE ball valve",
+   "sizes": [
+    {
+     "code": "HSV20",
+     "size": "20mm"
+    },
+    {
+     "code": "HSV25",
+     "size": "25mm"
+    },
+    {
+     "code": "HSV32",
+     "size": "32mm"
+    },
+    {
+     "code": "HSV40",
+     "size": "40mm"
+    },
+    {
+     "code": "HSV50",
+     "size": "50mm"
+    },
+    {
+     "code": "HSV63",
+     "size": "63mm"
+    },
+    {
+     "code": "HSV75",
+     "size": "75mm"
+    },
+    {
+     "code": "HSV90",
+     "size": "90mm"
+    },
+    {
+     "code": "HSV110",
+     "size": "110mm"
+    }
+   ]
+  },
+  {
+   "id": "bv-pvc-ball-valve",
+   "name": "PVC Ball Valve",
+   "range": "Ball Valves",
+   "use": "Quarter-turn valve for uPVC lines.",
+   "also_called": "uPVC ball valve, white valve",
+   "sizes": [
+    {
+     "code": "PVCV20",
+     "size": "20mm"
+    },
+    {
+     "code": "PVCV25",
+     "size": "25mm"
+    },
+    {
+     "code": "PVCV32",
+     "size": "32mm"
+    },
+    {
+     "code": "PVCV40",
+     "size": "40mm"
+    },
+    {
+     "code": "PVCV50",
+     "size": "50mm"
+    },
+    {
+     "code": "PVCV63",
+     "size": "63mm"
+    },
+    {
+     "code": "PVCV75",
+     "size": "75mm"
+    },
+    {
+     "code": "PVCV90",
+     "size": "90mm"
+    },
+    {
+     "code": "PVCV110",
+     "size": "110mm"
+    }
+   ]
+  },
+  {
+   "id": "bv-hdpe-tee-valve",
+   "name": "HDPE Tee Valve",
+   "range": "Ball Valves",
+   "use": "Three-way valve with compression ends.",
+   "also_called": "three way valve, tee ball valve",
+   "sizes": [
+    {
+     "code": "TV20",
+     "size": "20mm"
+    },
+    {
+     "code": "TV25",
+     "size": "25mm"
+    },
+    {
+     "code": "TV32",
+     "size": "32mm"
+    }
+   ]
+  },
+  {
+   "id": "bv-ppr-ball-valve",
+   "name": "PPR Ball Valve",
+   "range": "Ball Valves",
+   "use": "Quarter-turn valve for PPR plumbing.",
+   "also_called": "PPRC ball valve, green valve",
+   "sizes": [
+    {
+     "code": "PPRV20",
+     "size": "20mm"
+    },
+    {
+     "code": "PPRV25",
+     "size": "25mm"
+    }
+   ]
+  }
+ ],
+ "how_to_order": "Send product codes and quantities by WhatsApp or email for a quote. Prices, stock and delivery are confirmed by Sales."
+}

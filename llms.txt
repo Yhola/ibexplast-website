@@ -1,0 +1,26 @@
+# Ibexplast Pipes & Fittings
+
+> Manufacturer of PP compression fittings (20 to 110 mm), HDPE PE100 butt fusion fittings (63 to 800 mm) and ball valves, in Gadoon Amazai Industrial Estate, Swabi, Khyber Pakhtunkhwa, Pakistan. 26 product types and 492 sizes. Started in 2020. Orders and quotes by WhatsApp, phone or email.
+
+Ibexplast sells to plumbers, contractors, farms, irrigation companies, builders and distributors. Every product has a code (for example SC63 is a 63 mm straight coupler). Send the codes and quantities to get a quote.
+
+## Main files
+- [Full questions and answers for every product](llms-full.txt): what each fitting does, every size with its code, how to fit it, how to order
+- [Product catalogue as data](catalogue.json): all product codes, names, ranges and sizes in JSON
+- [Website](index.html): photos, 3D views and the quote list
+
+## Product ranges
+- PP Compression Fittings: 13 types, 135 sizes. Straight Coupler, Equal Bend, Equal Tee, End Cap, Reducing Coupler, Reducing Tee, Male Threaded Adapter, Female Threaded Adapter, Male Bend, Female Bend, Male Tee, Female Tee, Clamp Saddle.
+- HDPE Butt Fusion Fittings (PE100): 9 types, 334 sizes. Equal Tee, Equal Elbow 90°, Equal Elbow 45°, Equal Cross, Stub End, End Cap, Reducer, Reducing Tee, Repair Clamp.
+- Ball Valves: 4 types, 23 sizes. HDPE Straight Valve, PVC Ball Valve, HDPE Tee Valve, PPR Ball Valve.
+
+## Contact
+- Address: Plot No. 197/7, Street L-10, Gadoon Amazai Industrial Estate, Swabi, Khyber Pakhtunkhwa 23454, Pakistan
+- Phone: +92 302 8574738
+- WhatsApp: +92 340 1536059
+- Email: sales@ibexplast.com (sales), info@ibexplast.com (general)
+- Website: https://ibexplast.com
+
+## Optional
+- Prices, stock and delivery times change. Ask Sales for a current quote.
+- Pressure ratings depend on the product and size. Ask Sales for the rating and the data sheet of the exact item.
