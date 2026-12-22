@@ -9,17 +9,23 @@
   "info": "info@ibexplast.com"
  },
  "ranges": {
-  "pp": "PP Compression Fittings",
-  "bf": "HDPE Butt Fusion Fittings (PE100)",
-  "bv": "Ball Valves"
+  "upvc": "UPVC Fittings",
+  "hdpe": "HDPE Fittings",
+  "pp": "Compression Fittings",
+  "pph": "PP-H Fittings",
+  "valves": "Valves",
+  "pipes": "Pressure Pipes",
+  "welding": "PE Welding Machines"
  },
  "products": [
   {
    "id": "pp-straight-coupler",
    "name": "Straight Coupler",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Joins two PE pipes of the same size.",
    "also_called": "equal coupler, straight connector, joiner, socket",
+   "image": "https://ibexplast.com/img/p/pp-straight-coupler.webp",
    "sizes": [
     {
      "code": "SC20",
@@ -62,9 +68,11 @@
   {
    "id": "pp-equal-bend",
    "name": "Equal Bend",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Turns the pipe line 90 degrees. Same size on both ends.",
    "also_called": "elbow 90, bend, compression elbow",
+   "image": "https://ibexplast.com/img/p/pp-equal-bend.webp",
    "sizes": [
     {
      "code": "EB20",
@@ -107,9 +115,11 @@
   {
    "id": "pp-equal-tee",
    "name": "Equal Tee",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Adds a branch of the same size.",
    "also_called": "tee, T joint, compression tee",
+   "image": "https://ibexplast.com/img/p/pp-equal-tee.webp",
    "sizes": [
     {
      "code": "ET20",
@@ -152,9 +162,11 @@
   {
    "id": "pp-end-cap",
    "name": "End Cap",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Closes the end of a pipe.",
    "also_called": "stop end, plug, cap",
+   "image": "https://ibexplast.com/img/p/pp-end-cap.webp",
    "sizes": [
     {
      "code": "EC20",
@@ -197,9 +209,11 @@
   {
    "id": "pp-reducing-coupler",
    "name": "Reducing Coupler",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Joins a bigger pipe to a smaller pipe.",
    "also_called": "reducer, reducing joiner, reducing socket",
+   "image": "https://ibexplast.com/img/p/pp-reducing-coupler.webp",
    "sizes": [
     {
      "code": "RC25X20",
@@ -266,9 +280,11 @@
   {
    "id": "pp-reducing-tee",
    "name": "Reducing Tee",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Adds a smaller branch to the line.",
    "also_called": "reduced tee, branch tee",
+   "image": "https://ibexplast.com/img/p/pp-reducing-tee.webp",
    "sizes": [
     {
      "code": "RT25X20",
@@ -335,9 +351,11 @@
   {
    "id": "pp-male-threaded-adapter",
    "name": "Male Threaded Adapter",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Goes from PE pipe to a male thread.",
    "also_called": "MTA, male adaptor, male connector, BSP male",
+   "image": "https://ibexplast.com/img/p/pp-mta.webp",
    "sizes": [
     {
      "code": "MTA201",
@@ -428,9 +446,11 @@
   {
    "id": "pp-female-threaded-adapter",
    "name": "Female Threaded Adapter",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Goes from PE pipe to a female thread.",
    "also_called": "FTA, female adaptor, female connector, BSP female",
+   "image": "https://ibexplast.com/img/p/pp-fta.webp",
    "sizes": [
     {
      "code": "FTA201",
@@ -477,9 +497,11 @@
   {
    "id": "pp-male-bend",
    "name": "Male Bend",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "A 90 degree bend with a male thread.",
    "also_called": "male elbow, threaded elbow",
+   "image": "https://ibexplast.com/img/p/pp-male-bend.webp",
    "sizes": [
     {
      "code": "MB20",
@@ -518,9 +540,11 @@
   {
    "id": "pp-female-bend",
    "name": "Female Bend",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "A 90 degree bend with a female thread.",
    "also_called": "female elbow",
+   "image": "https://ibexplast.com/img/p/pp-female-bend.webp",
    "sizes": [
     {
      "code": "FB201",
@@ -551,9 +575,11 @@
   {
    "id": "pp-male-tee",
    "name": "Male Tee",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "A tee with a male threaded branch.",
    "also_called": "threaded tee male",
+   "image": "https://ibexplast.com/img/p/pp-male-tee.webp",
    "sizes": [
     {
      "code": "MT20",
@@ -584,9 +610,11 @@
   {
    "id": "pp-female-tee",
    "name": "Female Tee",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "A tee with a female threaded branch.",
    "also_called": "threaded tee female",
+   "image": "https://ibexplast.com/img/p/pp-female-tee.webp",
    "sizes": [
     {
      "code": "FT201",
@@ -613,9 +641,11 @@
   {
    "id": "pp-clamp-saddle",
    "name": "Clamp Saddle",
-   "range": "PP Compression Fittings",
+   "range": "Compression Fittings",
+   "page": "https://ibexplast.com/compression-fittings.html",
    "use": "Takes a branch from a pipe that is already laid.",
    "also_called": "tapping saddle, service saddle, saddle clamp",
+   "image": "https://ibexplast.com/img/p/pp-clamp-saddle.webp",
    "sizes": [
     {
      "code": "CS32",
@@ -674,9 +704,11 @@
   {
    "id": "bf-equal-tee",
    "name": "Equal Tee",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Same-size branch for a fused PE100 line.",
    "also_called": "tee, T joint, compression tee",
+   "image": "https://ibexplast.com/img/p/butt-tee.webp",
    "sizes": [
     {
      "code": "BFET63",
@@ -767,9 +799,11 @@
   {
    "id": "bf-equal-elbow-90",
    "name": "Equal Elbow 90°",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Turns a fused line 90 degrees.",
    "also_called": "90 degree elbow, bend",
+   "image": "https://ibexplast.com/img/p/butt-elbow.webp",
    "sizes": [
     {
      "code": "BFE90-63",
@@ -860,9 +894,11 @@
   {
    "id": "bf-equal-elbow-45",
    "name": "Equal Elbow 45°",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Turns a fused line 45 degrees.",
    "also_called": "45 degree elbow, bend",
+   "image": "https://ibexplast.com/img/p/butt-elbow-45.webp",
    "sizes": [
     {
      "code": "BFE45-63",
@@ -953,9 +989,11 @@
   {
    "id": "bf-equal-cross",
    "name": "Equal Cross",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Four-way joint of one size.",
    "also_called": "cross, four way",
+   "image": "https://ibexplast.com/img/p/butt-cross.webp",
    "sizes": [
     {
      "code": "BFEX63",
@@ -1010,9 +1048,11 @@
   {
    "id": "bf-stub-end",
    "name": "Stub End",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Makes a flanged joint with a backing ring.",
    "also_called": "flange adaptor, stub flange",
+   "image": "https://ibexplast.com/img/p/butt-stub-end.webp",
    "sizes": [
     {
      "code": "BFSE63",
@@ -1103,9 +1143,11 @@
   {
    "id": "bf-end-cap",
    "name": "End Cap",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Closes a fused pipe run.",
    "also_called": "stop end, plug, cap",
+   "image": "https://ibexplast.com/img/p/butt-end-cap.webp",
    "sizes": [
     {
      "code": "BFEC63",
@@ -1196,9 +1238,11 @@
   {
    "id": "bf-reducer",
    "name": "Reducer",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Joins two pipe sizes in one fused line.",
    "also_called": "concentric reducer",
+   "image": "https://ibexplast.com/img/p/butt-reducer.webp",
    "sizes": [
     {
      "code": "BFR63X50",
@@ -1621,9 +1665,11 @@
   {
    "id": "bf-reducing-tee",
    "name": "Reducing Tee",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Smaller branch from a fused main line.",
    "also_called": "reduced tee, branch tee",
+   "image": "https://ibexplast.com/img/p/butt-reducing-tee.webp",
    "sizes": [
     {
      "code": "BFRT75X63",
@@ -2042,9 +2088,11 @@
   {
    "id": "bf-repair-clamp",
    "name": "Repair Clamp",
-   "range": "HDPE Butt Fusion Fittings (PE100)",
+   "range": "HDPE Fittings",
+   "page": "https://ibexplast.com/hdpe-fittings.html",
    "use": "Seals a damaged pipe without cutting it.",
    "also_called": "pipe repair clamp, leak clamp",
+   "image": "https://ibexplast.com/img/p/butt-repair-clamp.webp",
    "sizes": [
     {
      "code": "BFRCL63",
@@ -2091,9 +2139,11 @@
   {
    "id": "bv-hdpe-straight-valve",
    "name": "HDPE Straight Valve",
-   "range": "Ball Valves",
+   "range": "Valves",
+   "page": "https://ibexplast.com/valves.html",
    "use": "Ball valve with compression ends for PE pipe.",
    "also_called": "compression ball valve, PE ball valve",
+   "image": "https://ibexplast.com/img/p/valves-hdpe-compression.webp",
    "sizes": [
     {
      "code": "HSV20",
@@ -2136,9 +2186,11 @@
   {
    "id": "bv-pvc-ball-valve",
    "name": "PVC Ball Valve",
-   "range": "Ball Valves",
+   "range": "Valves",
+   "page": "https://ibexplast.com/valves.html",
    "use": "Quarter-turn valve for uPVC lines.",
    "also_called": "uPVC ball valve, white valve",
+   "image": "https://ibexplast.com/img/p/valves-upvc.webp",
    "sizes": [
     {
      "code": "PVCV20",
@@ -2181,9 +2233,11 @@
   {
    "id": "bv-hdpe-tee-valve",
    "name": "HDPE Tee Valve",
-   "range": "Ball Valves",
+   "range": "Valves",
+   "page": "https://ibexplast.com/valves.html",
    "use": "Three-way valve with compression ends.",
    "also_called": "three way valve, tee ball valve",
+   "image": "https://ibexplast.com/img/p/valves-three-way.webp",
    "sizes": [
     {
      "code": "TV20",
@@ -2202,9 +2256,11 @@
   {
    "id": "bv-ppr-ball-valve",
    "name": "PPR Ball Valve",
-   "range": "Ball Valves",
+   "range": "Valves",
+   "page": "https://ibexplast.com/valves.html",
    "use": "Quarter-turn valve for PPR plumbing.",
    "also_called": "PPRC ball valve, green valve",
+   "image": "https://ibexplast.com/img/p/valves-pprc.webp",
    "sizes": [
     {
      "code": "PPRV20",
@@ -2215,6 +2271,156 @@
      "size": "25mm"
     }
    ]
+  },
+  {
+   "id": "upvc-elbow-90",
+   "name": "Elbow 90°",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Turns a uPVC pressure line by 90 degrees. Joined with solvent cement.",
+   "also_called": "bend 90, uPVC elbow",
+   "image": "https://ibexplast.com/img/p/upvc-elbow.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-equal-tee",
+   "name": "Equal Tee",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Takes a branch of the same size off a uPVC line.",
+   "also_called": "uPVC tee, T joint",
+   "image": "https://ibexplast.com/img/p/upvc-tee.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-socket",
+   "name": "Socket",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Joins two uPVC pipes of the same size in a straight line.",
+   "also_called": "coupler, coupling",
+   "image": "https://ibexplast.com/img/p/upvc-socket.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-reducer",
+   "name": "Reducer",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Joins a bigger uPVC pipe to a smaller one.",
+   "also_called": "reducing socket, reducing bush",
+   "image": "https://ibexplast.com/img/p/upvc-reducer.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-end-cap",
+   "name": "End Cap",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Closes the end of a uPVC pipe.",
+   "also_called": "cap, plug",
+   "image": "https://ibexplast.com/img/p/upvc-end-cap.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pph-elbow-90",
+   "name": "Elbow 90°",
+   "range": "PP-H Fittings",
+   "page": "https://ibexplast.com/pph-fittings.html",
+   "use": "Turns a PP-H line by 90 degrees.",
+   "also_called": "PP-H bend",
+   "image": "https://ibexplast.com/img/p/pph-elbow.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pph-equal-tee",
+   "name": "Equal Tee",
+   "range": "PP-H Fittings",
+   "page": "https://ibexplast.com/pph-fittings.html",
+   "use": "Takes a branch of the same size off a PP-H line.",
+   "also_called": "PP-H tee",
+   "image": "https://ibexplast.com/img/p/pph-tee.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pph-socket",
+   "name": "Socket",
+   "range": "PP-H Fittings",
+   "page": "https://ibexplast.com/pph-fittings.html",
+   "use": "Joins two PP-H pipes of the same size.",
+   "also_called": "coupler",
+   "image": "https://ibexplast.com/img/p/pph-socket.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pph-reducer",
+   "name": "Reducer",
+   "range": "PP-H Fittings",
+   "page": "https://ibexplast.com/pph-fittings.html",
+   "use": "Joins a bigger PP-H pipe to a smaller one.",
+   "also_called": "reducing socket",
+   "image": "https://ibexplast.com/img/p/pph-reducer.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pph-end-cap",
+   "name": "End Cap",
+   "range": "PP-H Fittings",
+   "page": "https://ibexplast.com/pph-fittings.html",
+   "use": "Closes the end of a PP-H pipe.",
+   "also_called": "cap",
+   "image": "https://ibexplast.com/img/p/pph-end-cap.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pph-ball-valve",
+   "name": "PP-H Ball Valve",
+   "range": "PP-H Fittings",
+   "page": "https://ibexplast.com/pph-fittings.html",
+   "use": "Quarter-turn valve to open and close a PP-H line.",
+   "also_called": "PP-H valve",
+   "image": "https://ibexplast.com/img/p/pph-ball-valve.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pipe-hdpe-pe100",
+   "name": "HDPE PE100 Pressure Pipe",
+   "range": "Pressure Pipes",
+   "page": "https://ibexplast.com/pipes.html",
+   "use": "Black PE100 pipe with blue stripes for drinking water, irrigation and mains. In coils or straight lengths.",
+   "also_called": "HDPE pipe, PE pipe, polyethylene pipe",
+   "image": "https://ibexplast.com/img/p/pipe-hdpe.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "pipe-upvc",
+   "name": "uPVC Pressure Pipe",
+   "range": "Pressure Pipes",
+   "page": "https://ibexplast.com/pipes.html",
+   "use": "Grey uPVC pressure pipe with socket ends for cold water lines.",
+   "also_called": "PVC pipe, uPVC pipe",
+   "image": "https://ibexplast.com/img/p/pipe-upvc.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "weld-butt-fusion",
+   "name": "Butt Fusion Welding Machine",
+   "range": "PE Welding Machines",
+   "page": "https://ibexplast.com/welding.html",
+   "use": "Clamps, faces, heats and joins two PE pipe ends. Comes with heater plate, facing tool and hydraulic unit.",
+   "also_called": "butt welding machine, HDPE welding machine",
+   "image": "https://ibexplast.com/img/p/weld-butt.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "weld-electrofusion",
+   "name": "Electrofusion Welding Machine",
+   "range": "PE Welding Machines",
+   "page": "https://ibexplast.com/welding.html",
+   "use": "Control unit that heats electrofusion couplers and saddles to join PE pipe.",
+   "also_called": "electrofusion machine, EF machine",
+   "image": "https://ibexplast.com/img/p/weld-electro.webp",
+   "sizes": "on request"
   }
  ],
  "how_to_order": "Send product codes and quantities by WhatsApp or email for a quote. Prices, stock and delivery are confirmed by Sales."
