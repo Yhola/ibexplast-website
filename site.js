@@ -32,7 +32,7 @@ if(!window.IBX)return;
 var P=window.IBX,C=window.IBXC,dlg=$('#qv'),curP,cart={};
 try{cart=JSON.parse(localStorage.getItem('ibxq')||'{}')}catch(e){}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-function open(id){var p=P[id];curP=id;$('#qi').src='img/p/'+p.i+'.webp?v=20261223b';$('#qi').alt=p.n;$('#qc').textContent=C[p.c];$('#qn').textContent=p.n;$('#qu').textContent=p.u;$('#qa').textContent=p.a?('Also called: '+p.a):'';
+function open(id){var p=P[id];curP=id;$('#qi').src='img/p/'+p.i+'.webp?v=20261223c';$('#qi').alt=p.n;$('#qc').textContent=C[p.c];$('#qn').textContent=p.n;$('#qu').textContent=p.u;$('#qa').textContent=p.a?('Also called: '+p.a):'';
  $('#qs').innerHTML=p.s.length?'<table class="st"><thead><tr><th>Size</th><th>Code</th></tr></thead><tbody>'+p.s.map(function(s){return '<tr><td>'+esc(s[1])+'</td><td>'+esc(s[0])+'</td></tr>'}).join('')+'</tbody></table>':'<p><b>Sizes:</b> on request. Ask our sales team for sizes and pressure class.</p>';
  $('#qw').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Assalam o Alaikum. Please send the price of '+p.n+' ('+C[p.c]+'). Size: ___ Quantity: ___');
  $('#qadd').textContent=cart[id]?'Added to quote':'Add to quote';dlg.showModal()}
