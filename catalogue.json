@@ -2272,26 +2272,6 @@
    ]
   },
   {
-   "id": "upvc-elbow-90",
-   "name": "Elbow 90°",
-   "range": "UPVC Fittings",
-   "page": "https://ibexplast.com/upvc-fittings.html",
-   "use": "Turns a uPVC pressure line by 90 degrees. Joined with solvent cement.",
-   "also_called": "bend 90, uPVC elbow",
-   "image": "https://ibexplast.com/img/p/upvc-elbow.webp",
-   "sizes": "on request"
-  },
-  {
-   "id": "upvc-equal-tee",
-   "name": "Equal Tee",
-   "range": "UPVC Fittings",
-   "page": "https://ibexplast.com/upvc-fittings.html",
-   "use": "Takes a branch of the same size off a uPVC line.",
-   "also_called": "uPVC tee, T joint",
-   "image": "https://ibexplast.com/img/p/upvc-tee.webp",
-   "sizes": "on request"
-  },
-  {
    "id": "upvc-socket",
    "name": "Socket",
    "range": "UPVC Fittings",
@@ -2302,23 +2282,83 @@
    "sizes": "on request"
   },
   {
-   "id": "upvc-reducer",
-   "name": "Reducer",
+   "id": "upvc-elbow-90",
+   "name": "Elbow 90°",
    "range": "UPVC Fittings",
    "page": "https://ibexplast.com/upvc-fittings.html",
-   "use": "Joins a bigger uPVC pipe to a smaller one.",
-   "also_called": "reducing socket, reducing bush",
+   "use": "Turns a uPVC line by 90 degrees.",
+   "also_called": "bend 90, uPVC elbow",
+   "image": "https://ibexplast.com/img/p/upvc-elbow.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-elbow-45",
+   "name": "Elbow 45°",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Turns a uPVC line by 45 degrees.",
+   "also_called": "bend 45",
+   "image": "https://ibexplast.com/img/p/upvc-elbow-45.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-elbow-door",
+   "name": "Elbow 90° with Cleaning Door",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "A 90 degree elbow with a screw door to clean the line.",
+   "also_called": "inspection bend, access elbow",
+   "image": "https://ibexplast.com/img/p/upvc-elbow-door.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-reducing-tee",
+   "name": "Reducing Tee",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Takes a smaller branch off a uPVC line.",
+   "also_called": "uPVC tee, T joint",
+   "image": "https://ibexplast.com/img/p/upvc-reducing-tee.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-y-tee",
+   "name": "Y Tee",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Joins a branch at 45 degrees so waste flows smoothly into the main line.",
+   "also_called": "Y branch, wye, 45 degree branch",
+   "image": "https://ibexplast.com/img/p/upvc-y-tee.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-reducing-y",
+   "name": "Reducing Y Tee",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "A 45 degree branch with a smaller branch size.",
+   "also_called": "reducing wye",
+   "image": "https://ibexplast.com/img/p/upvc-reducing-y.webp",
+   "sizes": "on request"
+  },
+  {
+   "id": "upvc-reducer",
+   "name": "Reducer Bush",
+   "range": "UPVC Fittings",
+   "page": "https://ibexplast.com/upvc-fittings.html",
+   "use": "Fits inside a bigger socket to take a smaller pipe.",
+   "also_called": "reducing bush, reducer",
    "image": "https://ibexplast.com/img/p/upvc-reducer.webp",
    "sizes": "on request"
   },
   {
-   "id": "upvc-end-cap",
-   "name": "End Cap",
+   "id": "upvc-p-trap",
+   "name": "P-Trap",
    "range": "UPVC Fittings",
    "page": "https://ibexplast.com/upvc-fittings.html",
-   "use": "Closes the end of a uPVC pipe.",
-   "also_called": "cap, plug",
-   "image": "https://ibexplast.com/img/p/upvc-end-cap.webp",
+   "use": "Holds a water seal under a sink or floor drain to stop bad smells.",
+   "also_called": "P trap, siphon",
+   "image": "https://ibexplast.com/img/p/upvc-p-trap.webp",
    "sizes": "on request"
   },
   {
@@ -2333,10 +2373,10 @@
   },
   {
    "id": "pipe-upvc",
-   "name": "uPVC Pressure Pipe",
+   "name": "uPVC Pipe",
    "range": "Pressure Pipes",
    "page": "https://ibexplast.com/pipes.html",
-   "use": "Grey uPVC pressure pipe with socket ends for cold water lines.",
+   "use": "White uPVC pipe for drainage and cold water lines.",
    "also_called": "PVC pipe, uPVC pipe",
    "image": "https://ibexplast.com/img/p/pipe-upvc.webp",
    "sizes": "on request"
