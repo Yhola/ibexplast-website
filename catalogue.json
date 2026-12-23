@@ -12,7 +12,6 @@
   "upvc": "UPVC Fittings",
   "hdpe": "HDPE Fittings",
   "pp": "Compression Fittings",
-  "pph": "PP-H Fittings",
   "valves": "Valves",
   "pipes": "Pressure Pipes",
   "welding": "PE Welding Machines"
@@ -2320,66 +2319,6 @@
    "use": "Closes the end of a uPVC pipe.",
    "also_called": "cap, plug",
    "image": "https://ibexplast.com/img/p/upvc-end-cap.webp",
-   "sizes": "on request"
-  },
-  {
-   "id": "pph-elbow-90",
-   "name": "Elbow 90°",
-   "range": "PP-H Fittings",
-   "page": "https://ibexplast.com/pph-fittings.html",
-   "use": "Turns a PP-H line by 90 degrees.",
-   "also_called": "PP-H bend",
-   "image": "https://ibexplast.com/img/p/pph-elbow.webp",
-   "sizes": "on request"
-  },
-  {
-   "id": "pph-equal-tee",
-   "name": "Equal Tee",
-   "range": "PP-H Fittings",
-   "page": "https://ibexplast.com/pph-fittings.html",
-   "use": "Takes a branch of the same size off a PP-H line.",
-   "also_called": "PP-H tee",
-   "image": "https://ibexplast.com/img/p/pph-tee.webp",
-   "sizes": "on request"
-  },
-  {
-   "id": "pph-socket",
-   "name": "Socket",
-   "range": "PP-H Fittings",
-   "page": "https://ibexplast.com/pph-fittings.html",
-   "use": "Joins two PP-H pipes of the same size.",
-   "also_called": "coupler",
-   "image": "https://ibexplast.com/img/p/pph-socket.webp",
-   "sizes": "on request"
-  },
-  {
-   "id": "pph-reducer",
-   "name": "Reducer",
-   "range": "PP-H Fittings",
-   "page": "https://ibexplast.com/pph-fittings.html",
-   "use": "Joins a bigger PP-H pipe to a smaller one.",
-   "also_called": "reducing socket",
-   "image": "https://ibexplast.com/img/p/pph-reducer.webp",
-   "sizes": "on request"
-  },
-  {
-   "id": "pph-end-cap",
-   "name": "End Cap",
-   "range": "PP-H Fittings",
-   "page": "https://ibexplast.com/pph-fittings.html",
-   "use": "Closes the end of a PP-H pipe.",
-   "also_called": "cap",
-   "image": "https://ibexplast.com/img/p/pph-end-cap.webp",
-   "sizes": "on request"
-  },
-  {
-   "id": "pph-ball-valve",
-   "name": "PP-H Ball Valve",
-   "range": "PP-H Fittings",
-   "page": "https://ibexplast.com/pph-fittings.html",
-   "use": "Quarter-turn valve to open and close a PP-H line.",
-   "also_called": "PP-H valve",
-   "image": "https://ibexplast.com/img/p/pph-ball-valve.webp",
    "sizes": "on request"
   },
   {
